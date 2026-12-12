@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Muzammil (Eunum) 👋</h1>
+<h1 align="center">Hi, I'm Eunum 👋</h1>
 
 <h3 align="center">Smart Contract Developer | DeFi & Security</h3>
 
@@ -10,21 +10,32 @@ I build DeFi protocols and smart contracts with Solidity and Foundry on EVM chai
 
 - Write protocol-level contracts (tokens, vaults, upgrades, DAOs, account abstraction)
 - Comfortable with EVM basics: storage, calldata, events, gas
-- Used React, Next.js and Node.js only to see how an app talks to the chain.
+- Used React, Next.js and Node.js only to see how an app talks to the chain
 
-### Currently working on
+---
 
-- Learning more Solidity and DeFi from [Smart Contract Programmer](https://www.youtube.com/@smartcontractprogrammer)
-- Building a Uniswap V1 style AMM in Foundry
-- After the AMM: more DeFi protocols I have not built yet
+## 🎯 Current Learning Focus
+
+Going deeper into Solidity and DeFi.
+
+**Solidity**
+
+- Gas optimization and inline assembly (Yul)
+- Smart contract bugs, and how they show up in audit reports
+
+**DeFi**
+
+- AMMs design: stable swaps and concentrated liquidity
+- Lending protocols: interest rates, collateral, liquidations
+- Cross-chain: messaging, bridges and token transfers
 
 ---
 
 ## 🛠️ Skills & Tools
 
 - **Smart Contract Development**: Solidity, Foundry, OpenZeppelin
-- **DeFi & Oracles**: ERC-20 / 721 / 1155, Chainlink (Data Feeds, VRF, Automation, Functions)
-- **Protocol Concepts**: Upgradeable contracts, access control, account abstraction, DAOs
+- **DeFi & Oracles**: ERC-20 / 721 / 1155, Chainlink CRE
+- **Protocol Concepts**: Uniswap v4 hooks, upgradeable contracts, access control, account abstraction, DAOs
 - **EVM Basics**: Storage layout, calldata, events, gas costs
 - **Tooling**: Git / GitHub, Anvil, EVM testnets
 - **Off-chain**: Keeper bots with Node.js, Ethers.js, viem
@@ -39,15 +50,15 @@ I build DeFi protocols and smart contracts with Solidity and Foundry on EVM chai
 
 ## 🔨 Projects
 
+- 🏆 **[Syndicate Hook](https://github.com/0xEunum/syndicate)** - _Winner, Uniswap Hook Incubator (UHI-11) Hookathon, Active Management & Curation track_
+  Copy-LP on Uniswap v4. Follow a manager whose own money sits in the same position as yours. The hook makes the manager keep a minimum share and records their track record on-chain.
+
 - ⏳ **[Delay Protocol](https://github.com/0xEunum/delay-protocol)**
   Send ETH with a time delay. Sender can cancel. Receiver gets a DToken they can trade. A keeper finishes the transfer.
 
 - 📈 **[HelixFi](https://github.com/0xEunum/helixfi)**
   Limit orders on Conflux eSpace. Uses Pyth prices and Swappi to swap.
   _Conflux Network Global Hackfest 2026_
-
-- 📦 **[foundry](https://github.com/0xEunum/foundry)**
-  Advanced Foundry course work in one repo (submodules): ERC-20, ERC-721, merkle airdrop, rebase token, upgrades, DAO, stablecoin, account abstraction.
 
 - 🔄 **[Rebase Token](https://github.com/0xEunum/foundry-Rebase-Token)**
   Deposit into a vault and get a token whose balance grows. Also works across chains.
@@ -70,20 +81,6 @@ I build DeFi protocols and smart contracts with Solidity and Foundry on EVM chai
 - Advanced Foundry ✅
 - Chainlink Fundamentals ✅
 - Full-Stack Web3 Development ✅
-
----
-
-## 🎯 Current Learning Focus
-
-Things I have not built yet:
-
-- AMM design beyond V1 (constant product, stable pairs, concentrated liquidity)
-- Lending pools: borrow, interest, collateral, liquidation
-- Flash loans and how other protocols use them
-- Yield: staking, restaking, vault strategies
-- Perps and funding (later)
-
-Each one becomes a Foundry repo when I learn it.
 
 ---
 
@@ -119,4 +116,4 @@ Each one becomes a Foundry repo when I learn it.
 
 ---
 
-> 🫱🏼‍🫲🏼 Let's build secure, production-grade Web3 protocols together.
+> Let's connect!
